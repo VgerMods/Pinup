@@ -8,6 +8,9 @@ on:
         description: 'Addon version'
         required: true
 
+env:
+  FOREVER_VERSION: 16001
+
 jobs:
   package:
     name: Create zips and tag
@@ -36,6 +39,16 @@ jobs:
         zip -9 -r ${{steps.init.outputs.tag_name}}.zip ${{steps.init.outputs.addon_name}}
         cd ..
 
+    - name: Replace TOC version for Forever
+      run: |
+        sed -i 's/Interface: *[0-9, ]\+/Interface: ${{env.FOREVER_VERSION}}/g' .releases/${{steps.init.outputs.addon_name}}/${{steps.init.outputs.addon_name}}.toc
+
+    - name: Create Forever zip
+      run: |
+        cd .releases
+        zip -9 -r ${{steps.init.outputs.tag_name}}-Forever.zip ${{steps.init.outputs.addon_name}}
+        cd ..
+
     - name: Tag this version
       id: create_release
       uses: actions/create-release@v1
@@ -56,4 +69,14 @@ jobs:
         upload_url: ${{ steps.create_release.outputs.upload_url }}
         asset_path: .releases/${{steps.init.outputs.tag_name}}.zip
         asset_name: ${{steps.init.outputs.tag_name}}.zip
+        asset_content_type: application/zip
+
+    - name: Add Forever zip to release
+      uses: actions/upload-release-asset@v1
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      with:
+        upload_url: ${{ steps.create_release.outputs.upload_url }}
+        asset_path: .releases/${{steps.init.outputs.tag_name}}-Forever.zip
+        asset_name: ${{steps.init.outputs.tag_name}}-Forever.zip
         asset_content_type: application/zip
