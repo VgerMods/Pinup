@@ -34,6 +34,8 @@ I'm not planning on adding a lot of features to this addon, but if you find some
 
 ## Version history
 
+### Version 1.0.4
+
 ### Version 1.0.3
 
 * Improved how Pinup appears in your addons list.
