@@ -1,6 +1,6 @@
 ﻿## Interface: 120105, 16001
 ## Title: Pinup
-## Version: 1.0.4
+## Version: 1.0.5
 ## Notes: Use /way without any other addons.
 
 ## IconTexture: Interface\AddOns\Pinup\Textures\MapPinIcon.tga

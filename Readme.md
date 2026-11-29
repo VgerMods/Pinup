@@ -34,6 +34,8 @@ I'm not planning on adding a lot of features to this addon, but if you find some
 
 ## Version history
 
+### Version 1.0.5
+
 ### Version 1.0.4
 
 * Forever: Added partial support for WoW Forever—adding a waypoint using the name of a map (`/way Orgrimmar 1.2 3.4`) does not work on Forever, but basic waypoints do.
