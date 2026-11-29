@@ -2,7 +2,7 @@
 
 A small addon to let you use `/way` commands without TomTom or any other addons.
 
-**Not compatible with WoW Classic.**
+**Compatible with modern WoW and WoW Forever, but not any WoW Classic version.**
 
 ## Installing
 
