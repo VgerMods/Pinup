@@ -26,15 +26,19 @@ Note that the game's built-in feature only supports a single active map pin at a
 
 ## Feedback
 
-I'm not planning on adding a lot of features to this addon, but if you find something that doesn't work the way it should, feel free to reach out:
+I do not expect to make further significant changes to Pinup. It’s been an honor to be a part of your journeys through Azeroth.
 
-* Send me a message on [Facebook](https://facebook.com/vgermods)
-* Leave a comment on CurseForge
+* [See all of my addons](https://www.vgermods.com)
+* You can reach me on [Facebook](https://www.facebook.com/vgermods)
 * Email vger at vgermods.com
 
 ## Version history
 
-### Version 1.0.5
+### Version 1.1.0
+
+I do not expect to make further significant changes to Pinup. It’s been an honor to be a part of your journeys through Azeroth.
+
+* Pinup is now licensed under the MIT license, which is not interesting to you unless you're also an addon author and does not affect the way that the addon functions. (Previously, it was licensed under Creative Commons Attribution-NonCommercial-NoDerivs 4.0.)
 
 ### Version 1.0.4
 
@@ -65,4 +69,4 @@ I'm not planning on adding a lot of features to this addon, but if you find some
 ---
 by Vger-Azjol-Nerub—[www.vgermods.com](https://www.vgermods.com)
 
-© 2020-2026 Travis Spomer. This mod is released under the Creative Commons [Attribution-NonCommercial-NoDerivs 4.0](http://creativecommons.org/licenses/by-nc-nd/4.0) license. By using the mod you agree to the terms of the license.
+© 2020-2026 Travis Spomer. This mod is released under the [MIT license](License.txt). By using the mod you agree to the terms of the license.

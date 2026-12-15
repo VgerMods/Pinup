@@ -1,11 +1,10 @@
 ﻿-- Pinup by Vger-Azjol-Nerub
 -- www.vgermods.com
--- © 2020-2026 Travis Spomer.  This mod is released under the Creative Commons Attribution-NonCommercial-NoDerivs 4.0 license.
--- See Readme.md for more information.
+-- © 2006-2026 Travis Spomer. See Readme.md for more information.
 
 ------------------------------------------------------------
 
-Pinup = { Version = 1.0005 }
+Pinup = { Version = 1.0100 }
 local _
 
 Pinup.SetPinAtSelf = function()
